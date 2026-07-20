@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Sitemap — mówi Google gdzie szukać mapy strony
+Sitemap: https://jul-szczepanski.pl/sitemap.xml
+
+# Blokuj dostęp do folderu Next.js (pliki techniczne, nie treść)
+Disallow: /_next/
